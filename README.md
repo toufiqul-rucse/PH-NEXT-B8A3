@@ -104,10 +104,6 @@ Two `INNER JOIN` clauses connect each booking to its buyer and event. Joining on
 
 The two SQL Bootcamp events illustrate why the reports use event IDs and stored totals. Event 104 sold six tickets across four bookings at two different prices. Its revenue is 1950.00, while event 101 earned 3000.00 from the same number of tickets.
 
-## Viva Video
-
-Recording link pending.
-
 ## Conclusion
 
 Booking history answers whether anyone ever reserved a seat. Confirmed bookings answer how many tickets are still sold and how much revenue those sales generated.
